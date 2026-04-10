@@ -1,0 +1,43 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Model weights (GitHub file limit 100MB; regenerate via run.py)
+*.safetensors
+pytorch_model.bin
+pytorch_model*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# Generated eval reports (optional; recreated on test eval)
+outputs/results/*
+!outputs/results/.gitkeep
+
+# Hugging Face & datasets cache
+.cache/
+**/.huggingface/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
