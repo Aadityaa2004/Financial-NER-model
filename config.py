@@ -1,11 +1,12 @@
 """Central configuration for the FiNER-ORD NER pipeline."""
 
 from dataclasses import dataclass, field
-from typing import Dict, List
+from typing import Dict, List, Optional
 
 
 @dataclass
 class Config:
+    experiment_name: str = "baseline"
     model_name: str = "bert-base-uncased"
     dataset_name: str = "gtfintechlab/finer-ord"
     max_length: int = 128
@@ -15,6 +16,8 @@ class Config:
     num_epochs: int = 10
     warmup_ratio: float = 0.1
     early_stopping_patience: int = 3
+    clip_grad_max_norm: Optional[float] = 1.0
+    hidden_dropout_prob: Optional[float] = None
     seed: int = 42
     output_dir: str = "outputs/"
     checkpoint_dir: str = "outputs/checkpoints/"

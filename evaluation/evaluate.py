@@ -58,7 +58,9 @@ def run_test_evaluation(
     log("seqeval classification_report (strict IOB2):\n" + report_str)
 
     os.makedirs(config.results_dir, exist_ok=True)
-    out_path = os.path.join(config.results_dir, "classification_report.txt")
+    out_path = os.path.join(
+        config.results_dir, f"{config.experiment_name}_classification_report.txt"
+    )
     with open(out_path, "w", encoding="utf-8") as f:
         f.write("Token-level accuracy (masked): {:.4f}\n\n".format(tok_acc))
         f.write(report_str)

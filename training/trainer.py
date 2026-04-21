@@ -77,7 +77,10 @@ def train(
             outputs = model(**batch)
             loss = outputs.loss
             loss.backward()
-            torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
+            if config.clip_grad_max_norm is not None:
+                torch.nn.utils.clip_grad_norm_(
+                    model.parameters(), max_norm=config.clip_grad_max_norm
+                )
             optimizer.step()
             scheduler.step()
             running_loss += float(loss.item())
