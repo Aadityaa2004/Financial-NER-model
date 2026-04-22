@@ -1,0 +1,12 @@
+Token-level accuracy (masked): 0.9830
+
+              precision    recall  f1-score   support
+
+         LOC       0.82      0.81      0.82       299
+         ORG       0.71      0.83      0.77       542
+         PER       0.92      0.95      0.94       284
+
+   micro avg       0.79      0.86      0.82      1125
+   macro avg       0.82      0.86      0.84      1125
+weighted avg       0.80      0.86      0.82      1125
+

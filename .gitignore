@@ -30,6 +30,7 @@ pytorch_model*.bin
 # Generated eval reports (optional; recreated on test eval)
 outputs/results/*
 !outputs/results/.gitkeep
+!outputs/results/*.txt
 
 # Hugging Face & datasets cache
 .cache/
