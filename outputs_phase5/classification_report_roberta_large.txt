@@ -1,0 +1,17 @@
+Model: roberta-large
+Token-level accuracy (masked): 0.9844
+
+              precision    recall  f1-score   support
+
+         LOC       0.83      0.89      0.86       299
+         ORG       0.75      0.82      0.78       543
+         PER       0.93      0.96      0.95       284
+
+   micro avg       0.82      0.87      0.84      1126
+   macro avg       0.84      0.89      0.86      1126
+weighted avg       0.82      0.87      0.84      1126
+
+Macro entity F1 : 0.8610
+LOC F1           : 0.8608
+ORG F1           : 0.7834
+PER F1           : 0.9461
